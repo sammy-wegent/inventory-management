@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -126,6 +127,19 @@ export default {
       status: 'ステータス',
       expectedDelivery: '予定配達日',
       actualDelivery: '実際の配達日'
+    },
+    submittedOrders: {
+      title: '送信済み注文',
+      noOrders: 'まだ補充注文が送信されていません',
+      table: {
+        orderNumber: '注文番号',
+        items: '品目',
+        totalCost: '合計コスト',
+        leadTime: 'リードタイム',
+        submittedDate: '送信日',
+        expectedDelivery: '予定配達日',
+        status: 'ステータス'
+      }
     }
   },
 
@@ -188,6 +202,34 @@ export default {
     }
   },
 
+  // Restocking
+  restocking: {
+    title: '補充',
+    description: '予算に基づいた緊急品目の補充推奨を確認',
+    budgetLabel: '利用可能予算',
+    maxBudgetHint: '最大有効予算: {amount}',
+    recommendedItems: '推奨品目',
+    totalCost: '推奨合計コスト',
+    budgetRemaining: '残り予算',
+    placeOrder: '注文する',
+    placingOrder: '注文処理中...',
+    noRecommendations: 'この予算レベルでは推奨品目がありません',
+    orderSuccess: '注文{orderNumber}が正常に送信されました。注文タブの「送信済み注文」でご確認いただけます。',
+    orderError: '注文の送信に失敗しました',
+    table: {
+      item: '品目',
+      category: 'カテゴリ',
+      trend: 'トレンド',
+      currentDemand: '現在の需要',
+      forecastedDemand: '予測需要',
+      unitCost: '単価',
+      recommendedQty: '推奨数量',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
+    },
+    days: '{count}日'
+  },
+
   // Filters
   filters: {
     timePeriod: '期間',
@@ -206,7 +248,8 @@ export default {
     backordered: 'バックオーダー',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
-    adequate: '適量'
+    adequate: '適量',
+    submitted: '送信済み'
   },
 
   // Trends
